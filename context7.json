@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": ":package: sysmqttd",
+  "description": "Lightweight MQTT system telemetry daemon for single-board computers",
+  "excludeFolders": [
+    "conductor",
+    "dist",
+    "node_modules",
+    "target",
+    "test",
+    "tests"
+  ]
+}
